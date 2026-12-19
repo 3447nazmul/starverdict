@@ -2,7 +2,7 @@
 
 ![starverdict demo](examples/demo.png)
 
-Lat/lon and time in, tonight's sky chart, Moon phase and planets out. One tiny pure-Rust binary (469 KB, zero crates,
+Lat/lon and time in, tonight's sky chart, Moon phase and planets out. One tiny pure-Rust binary (480 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
